@@ -1,0 +1,10 @@
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\bin\Debug\pr12_v5_Laptev.exe.config
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\bin\Debug\pr12_v5_Laptev.exe
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\bin\Debug\pr12_v5_Laptev.pdb
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.Form1.resources
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.Properties.Resources.resources
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.exe
+C:\Users\305-10\Desktop\Лаптев ПР-21\pr12_v5_Laptev\obj\Debug\pr12_v5_Laptev.pdb
